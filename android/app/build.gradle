@@ -10,7 +10,7 @@ def androidxEspressoCoreVersion = rootProject.ext.androidxEspressoCoreVersion
 android {
     namespace = "com.dafyomi.app"
     // Must match the values in flake.nix
-    buildToolsVersion "35.0.0"
+    buildToolsVersion "36.0.0"
     compileSdk = rootProject.ext.compileSdkVersion
     defaultConfig {
         applicationId "com.dafyomi.app"

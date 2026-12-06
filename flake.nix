@@ -41,7 +41,7 @@
 
         # Must match the values in android/app/build.gradle
         # and android/variables.gradle
-        buildToolsVersion = "35.0.0";
+        buildToolsVersion = "36.0.0";
         androidComposition = pkgs.androidenv.composeAndroidPackages {
           buildToolsVersions = [ buildToolsVersion ];
           platformVersions = [ "37" ];
