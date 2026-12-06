@@ -44,7 +44,7 @@
         buildToolsVersion = "35.0.0";
         androidComposition = pkgs.androidenv.composeAndroidPackages {
           buildToolsVersions = [ buildToolsVersion ];
-          platformVersions = [ "36" ];
+          platformVersions = [ "37" ];
         };
         androidEnvironment = rec {
           ANDROID_SDK_ROOT = "${androidComposition.androidsdk}/libexec/android-sdk";
