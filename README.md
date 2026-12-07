@@ -9,10 +9,3 @@ Despite the name, this is mostly a zemanim app. It shows the zemanim one at a ti
 
 
 A live version of the app is available at https://avrahamappel.github.io/daf-yomi.
-
-## TODO List
-
-- [ ] Add Elm tests
-  - [ ] Fix date switching jump bug
-- [ ] Automate Android build with GHA
-- [x] Upgrade to Capacitor 7
