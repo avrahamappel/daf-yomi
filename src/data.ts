@@ -167,6 +167,7 @@ const getParsha = (hdate: HDate, gloc: GeoLocation): string => {
             | flags.CHOL_HAMOED
             | flags.SHABBAT_MEVARCHIM
             | flags.ROSH_CHODESH
+            // | flags.MOLAD
             | flags.CHANUKAH_CANDLES
             | flags.MAJOR_FAST
             | flags.MINOR_FAST
@@ -174,6 +175,9 @@ const getParsha = (hdate: HDate, gloc: GeoLocation): string => {
             | flags.MINOR_HOLIDAY
             | flags.OMER_COUNT
         ,
+        // Can't set molad via flag yet, see
+        // https://github.com/hebcal/hebcal-es6/pull/839
+        molad: true,
         start: hdate,
         end: hdate,
         location: getLocation(gloc),
