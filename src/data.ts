@@ -177,7 +177,10 @@ const getParsha = (hdate: HDate, gloc: GeoLocation): string => {
         end: hdate,
         location: getLocation(gloc),
     })
-    const chagStrs = chagEvents.map(ev => ev.render('he-x-NoNikud'));
+    const chagStrs = chagEvents
+        // Remove Chag HaBanot
+        .filter(ev => ev.getDesc() != "Chag HaBanot")
+        .map(ev => ev.render('he-x-NoNikud'));
 
     const sedra = new Sedra(hdate.getFullYear()).lookup(hdate);
     if (!sedra.chag) {
