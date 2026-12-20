@@ -162,6 +162,7 @@ const getShiurim = (hdate: HDate) => {
 const getParsha = (hdate: HDate, gloc: GeoLocation): string => {
     const chagEvents = HebrewCalendar.calendar({
         mask: flags.EREV
+            | flags.BEHAB
             | flags.CHAG
             | flags.CHOL_HAMOED
             | flags.SHABBAT_MEVARCHIM
