@@ -86,7 +86,7 @@
                 sed -i 's#commitHash = .*$#commitHash = "${commitHash}"#' hooks/versionInfoPlugin.js
                 sed -i 's#commitDate = .*$#commitDate = "${commitDate}"#' hooks/versionInfoPlugin.js
               '';
-              npmDepsHash = "sha256-QMlqgmh6fQiTt6waDrbZnSohdMr4Rf8fFeou/IW8PHc=";
+              npmDepsHash = "sha256-rlWRG9rQuXINnQCicPfDuYYz3i/VMGaP4INgbeYt0uw=";
               nativeBuildInputs = with pkgs; [ elmPackages.elm ];
               configurePhase = pkgs.elmPackages.fetchElmDeps {
                 elmPackages = import ./elm-srcs.nix;
